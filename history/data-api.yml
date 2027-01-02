@@ -1,7 +1,7 @@
 url: https://econdash.org/api/v1/timeseries/world_bank__gdp_nominal?country=USA&limit=1
 status: up
 code: 200
-responseTime: 389
-lastUpdated: 2027-01-01T03:27:22.817Z
+responseTime: 595
+lastUpdated: 2027-01-02T03:01:18.564Z
 startTime: 2026-10-16T12:51:12.043Z
 generator: Upptime <https://github.com/upptime/upptime>
